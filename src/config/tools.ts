@@ -75,9 +75,9 @@ export const tools: ToolLink[] = [
   {
     name: "PM Order Request",
     description:
-      "Submit property management order requests ex: New Appliance from Lowes.",
+      "Send purchase requests (e.g. a new appliance from Lowe's) to the purchaser. Moved to tgpm.app; the TGPM IP extension reads the Lowe's checkout for you.",
     category: "Maintenance",
-    url: "https://pm-order-request.vercel.app",
+    url: "https://www.tgpm.app/purchase-requests",
   },
   {
     name: "WO Search",
