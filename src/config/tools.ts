@@ -179,4 +179,11 @@ export const tools: ToolLink[] = [
     category: "Maintenance",
     url: "/maintenance-intelligence",
   },
+  {
+    name: "MyHome Admin Control",
+    description:
+      "Manage resident welcome packets, copy secure magic links, and launch inspector data capture sessions.",
+    category: "Resident",
+    url: "https://tgpm-ip.vercel.app",
+  },
 ];
